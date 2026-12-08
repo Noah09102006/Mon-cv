@@ -1,0 +1,88 @@
+*{
+    box-sizing: border-box;
+    
+
+}
+body {
+    background-color: darkgray;
+    font-family: "Segoe UI",Arial, sans-serif;
+}
+.conteneur{
+   
+    background-color: rgb(253, 246, 238);
+    border: solid black 1px;
+    min-width: 0;
+    max-width: 100%;
+    width: 75%;
+    margin:auto;
+    padding:7px;
+    overflow-wrap: anywhere;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid black;
+}
+main{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+}
+.pdp{
+    width:140px;
+    height: 190px;
+    object-fit: cover;
+    flex-shrink:0;
+    margin:auto auto;
+    padding: 5px 5px;
+}
+.BIO{
+    background-color: rgb(10, 38, 80);
+    display: flex;
+    flex-direction: row;
+    gap:30px;
+    align-items: center;
+}
+.nom{
+    padding:5px;
+}
+.Coord{
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+.date-formt{
+    display:flex;
+    flex-direction: column;
+    gap:5px;
+}
+.titre{
+    font-size: 1.1rem;
+}
+
+.titre2{
+    font-size: 0.9rem;
+    margin-left: 12px;
+}
+
+.titreA{
+    font-size: 1.1rem;
+}
+.ST{
+    margin-left: 12px;
+}
+.descri{
+    margin-left: 12px;
+}
+.lien{
+    margin: 3px;
+    margin-left: 20px;
+    text-decoration: none;
+    color:rgb(248, 241, 241);
+}
+
+.lien:hover{
+    transform:translateX(-6px);
+}
+.lien:hover span{
+    text-decoration: underline;
+}

@@ -1,0 +1,41 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(IMGR.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: "Segoe UI",Arial, sans-serif;
+
+}
+em{
+    color:darkgoldenrod;
+}
+main{
+    border: 1px solid rgba(248, 185, 27,0.25);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    box-shadow: -5px -3px 20px rgba(248, 185, 27, 0.281);
+    background-color: rgba(255, 255, 255,0.12);
+    text-align: center;
+    padding: 5px;
+    font-size: 1.3em;
+    color:#ffffff;
+}
+#a{
+    padding:2px;
+    border-radius: 5px;
+    border: 1px solid rgb(214, 159, 19);
+    text-decoration: none;
+    background-color: rgba(255, 255, 255,0.25);
+    color:rgb(250, 238, 206);
+    
+}
+
+#a:hover{
+    
+    font-size: 1.35rem;
+    box-shadow: 0 -5px 20px rgba(248, 185, 27, 0.281);
+}
